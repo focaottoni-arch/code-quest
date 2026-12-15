@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" role="img" aria-label="Professora Capivara de frente, com óculos redondos e livro azul">
+<defs>
+<radialGradient id="bg"><stop stop-color="#35668b"/><stop offset="1" stop-color="#142b42"/></radialGradient>
+<linearGradient id="fur" x2="0" y2="1"><stop stop-color="#e1af7d"/><stop offset="1" stop-color="#bb7e55"/></linearGradient>
+</defs>
+<circle cx="240" cy="240" r="225" fill="url(#bg)" stroke="#5a90b3" stroke-width="3"/>
+<path d="M74 144h26m-13-13v26m296 69h22m-11-11v22M82 315h16m-8-8v16m269-205h16m-8-8v16" fill="none" stroke="#93c7ef" stroke-width="3" stroke-linecap="round"/>
+<g stroke="#654332" stroke-width="6" stroke-linejoin="round">
+<path d="M146 322q-36 23-43 72 52 60 137 60t137-60q-7-49-43-72z" fill="#b88059"/>
+<path d="M143 135c-28-1-48-41-27-51 22-11 39 16 48 40zm194 0c28-1 48-41 27-51-22-11-39 16-48 40z" fill="#b77c58"/>
+<path d="M135 122c-12-4-19-18-12-22 8-5 17 7 22 17m200 5c12-4 19-18 12-22-8-5-17 7-22 17" fill="#e4a088" stroke="none"/>
+<path d="M110 187c0-59 52-83 130-83s130 24 130 83l-4 66c-2 45-28 87-126 87s-124-42-126-87z" fill="url(#fur)"/>
+<path d="M151 248c10-23 46-29 89-29s79 6 89 29l-7 42c-4 22-33 31-82 31s-78-9-82-31z" fill="#a66c50" stroke="#935b43" stroke-width="4"/>
+</g>
+<g fill="#523129"><ellipse cx="213" cy="245" rx="11" ry="6"/><ellipse cx="267" cy="245" rx="11" ry="6"/></g>
+<path d="M232 282q10-8 22-6" fill="none" stroke="#58372e" stroke-width="5" stroke-linecap="round"/>
+<path d="M161 156q14-7 27 0m103-4q11-23 28-16" fill="none" stroke="#724a35" stroke-width="5" stroke-linecap="round"/>
+<g fill="#292834"><ellipse cx="185" cy="187" rx="8" ry="11"/><ellipse cx="313" cy="187" rx="8" ry="11"/></g>
+<g fill="#ccecff" fill-opacity=".12" stroke="#25364c" stroke-width="6"><circle cx="176" cy="194" r="39"/><circle cx="304" cy="194" r="39"/></g>
+<path d="M215 193q25-19 50 0m-128 0-22-7m228 7 22-7" fill="none" stroke="#25364c" stroke-width="6" stroke-linecap="round"/>
+<path d="m149 184 12-12m116 12 12-12" fill="none" stroke="#fff5e5" stroke-width="3" opacity=".75" stroke-linecap="round"/>
+<path d="M240 373q-38-22-94-20v66q55-5 94 24 39-29 94-24v-66q-56-2-94 20z" fill="#448ac0" stroke="#243e5f" stroke-width="6" stroke-linejoin="round"/>
+<path d="M240 373q-41-22-89-19l-4-12q53-5 93 20 40-25 93-20l-4 12q-48-3-89 19z" fill="#eef4ff" stroke="#243e5f" stroke-width="4"/>
+<path d="M240 373v68m24-41q19-9 46-10m-46 22q19-9 46-10" fill="none" stroke="#255782" stroke-width="4" stroke-linecap="round"/>
+<g fill="#d6a174" stroke="#8f5c44" stroke-width="4"><ellipse cx="147" cy="396" rx="15" ry="11"/><ellipse cx="333" cy="396" rx="15" ry="11"/></g>
+</svg>

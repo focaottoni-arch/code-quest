@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code Quest — Aula SENAI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="quest.css">
+<script src="quest.js" defer></script>
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="index.html"><span>[&gt;_]</span>Code Quest</a><nav aria-label="Navegação"><a href="#briefing">Briefing</a><a href="#mundos">Missões</a></nav><button class="clock" id="clock" type="button" aria-label="Iniciar cronômetro da aula">▶ 60:00</button></div></header>
+<main>
+<div class="hero">
+<div><div class="eyebrow">● &nbsp; SENAI / AULA INTERATIVA</div><h1>Do zero ao<br><span>site jogável.</span></h1><p>Escolham um tema e personalizem um site com Tailwind CSS e Alpine.js. Vocês têm uma hora.</p><div class="actions"><a class="btn" href="#briefing">▶ Iniciar briefing</a><a class="btn ghost" href="#mundos">Ver missões ↓</a></div></div>
+<div class="terminal" aria-hidden="true"><div class="termbar"><i></i><i></i><i></i><span>missao.html</span></div><pre><span class="accent">01</span>  &lt;main <span class="blue">class</span>=<span class="accent">"p-6"</span>&gt;
+<span class="accent">02</span>    &lt;div <span class="purple">x-data</span>=<span class="accent">"{ aberto: false }"</span>&gt;
+<span class="accent">03</span>      // estilo + interação
+<span class="accent">04</span>    &lt;/div&gt;
+<span class="accent">05</span>  &lt;/main&gt;</pre></div>
+</div>
+<div class="timeline" aria-label="Roteiro de 60 minutos"><div><span>00–15 MIN</span>Briefing</div><div><span>15–20 MIN</span>Votação</div><div><span>20–55 MIN</span>Edição dos arquivos</div><div><span>55–60 MIN</span>Demonstração</div></div>
+<section id="briefing"><div class="sectionhead"><div><div class="eyebrow">Antes de jogar</div><h2>Briefing de 15 minutos</h2></div><a class="btn ghost" href="#mundos">Ir para votação ↓</a></div>
+<div class="lesson">
+<article class="panel"><span class="eyebrow">Minutos 0–6</span><h3>Tailwind CSS</h3><p>É um framework CSS baseado em classes utilitárias. Você combina classes direto no HTML para controlar o visual. <code>p-6</code> adiciona espaço interno, <code>rounded-xl</code> arredonda os cantos e <code>md:grid-cols-3</code> define três colunas a partir da largura média.</p><details><summary>Exemplo para mostrar à turma</summary><pre><code>&lt;div class="rounded-xl bg-amber-100 p-6"&gt;
+  Café da casa
+&lt;/div&gt;</code></pre></details></article>
+<article class="panel"><span class="eyebrow">Minutos 6–12</span><h3>Alpine.js</h3><p>É um framework JavaScript leve para adicionar interatividade direto no HTML. <code>x-data</code> define o estado, <code>x-on:click</code> altera esse estado ao clicar e <code>x-show</code> controla a exibição de um elemento.</p><details><summary>Exemplo para mostrar à turma</summary><pre><code>&lt;div x-data="{ aberto: false }"&gt;
+  &lt;button x-on:click="aberto = !aberto"&gt;Alternar&lt;/button&gt;
+  &lt;p x-show="aberto"&gt;Agora você me vê!&lt;/p&gt;
+&lt;/div&gt;</code></pre></details></article>
+</div><div class="panel" style="margin-top:12px"><h3>Minutos 12–15 · Carregamento por CDN</h3><p>Uma CDN entrega os scripts pela internet. Copiamos duas tags no <code>&lt;head&gt;</code> e o navegador carrega as ferramentas. O projeto já vem com essa configuração no index.html.</p><details><summary>Como repartir a aula entre cinco pessoas</summary><p>1 apresenta Tailwind, 2 apresenta Alpine, 3 demonstra a CDN e registra a votação, 4 guia a construção e 5 controla o tempo e conduz a demonstração final.</p></details></div></section>
+<section id="mundos"><div class="sectionhead"><div><div class="eyebrow">Seleção de missão</div><h2>Qual site vocês vão criar?</h2><p>Registrem os votos da turma e abram a missão vencedora.</p></div><span class="tag">3 MISSÕES</span></div><div id="worlds" class="worlds"></div><div class="actions"><button class="btn" id="winner" disabled>Iniciar missão vencedora</button></div><p id="vote-status" class="feedback" role="status"></p></section>
+<footer>Code Quest · Atividade prática de desenvolvimento web</footer>
+</main>
+</body>
+</html>

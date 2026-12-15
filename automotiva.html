@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automotiva — Code Quest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="quest.css">
+<script src="quest.js" defer></script>
+<script src="projeto.js" defer></script>
+</head>
+<body class="mission-page" data-mission="automotiva.html">
+<header><div class="bar"><a class="brand" href="index.html"><span>[&gt;_]</span>Code Quest</a><a class="btn ghost" style="margin-left:auto" href="index.html#mundos">← Missões</a><button class="clock" id="clock" type="button" aria-label="Iniciar cronômetro da aula">▶ 60:00</button></div></header>
+<main>
+<section id="oficina"><div class="sectionhead"><div><div class="eyebrow">Área de construção</div><h1 id="mission-title" style="font-size:clamp(30px,5vw,44px);line-height:1.1;margin:4px 0;letter-spacing:-.05em">Missão: Automotiva</h1><p id="mission-intro"></p></div></div>
+<article class="panel project">
+  <div class="file-tabs" aria-label="Etapas da atividade">
+    <button class="btn ghost" data-file="0" aria-pressed="true">Conectar</button>
+    <button class="btn ghost" data-file="1" aria-pressed="false">Tailwind</button>
+    <button class="btn ghost" data-file="2" aria-pressed="false">Alpine</button>
+    <button class="btn ghost" data-file="3" aria-pressed="false">Final</button>
+  </div>
+  <div class="coach">
+    <img id="capy" class="capy" src="capivara/hello.svg" alt="" width="124" height="124">
+    <div class="speech">
+      <span class="eyebrow" id="coach-label">Professora Capivara</span>
+      <p id="phase-task" role="status"></p>
+    </div>
+  </div>
+  <div id="practice">
+    <span class="label" id="example-label">TRECHO PARA DIGITAR</span>
+    <pre class="snippet guide-code"><code id="guide-snippet"></code></pre>
+    <label for="editor" class="label edit-label">DIGITE O TRECHO</label>
+    <div class="color-editor">
+      <pre aria-hidden="true" id="highlight"></pre>
+      <textarea id="editor" rows="3" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="example-label guide-snippet"></textarea>
+    </div>
+    <details id="code-location" class="code-location">
+      <summary>Onde entra?</summary>
+    <div class="code-comparison" aria-label="Antes e depois do código">
+      <figure><figcaption class="label">ANTES</figcaption><pre class="snippet"><code id="before-code"></code></pre></figure>
+      <figure><figcaption class="label">DEPOIS</figcaption><pre class="snippet"><code id="after-code"></code></pre></figure>
+    </div>
+    </details>
+    <div class="actions"><button class="btn ghost" id="back">← Voltar</button><button class="btn" id="next">Conferir</button></div>
+  </div>
+  <div id="finish" hidden>
+    <pre class="file-tree"><code>projeto/
+├── index.html
+├── css/estilo.css
+└── js/app.js</code></pre>
+    <button class="btn" id="download">↓ Baixar ZIP</button>
+  </div>
+  <div class="actions workshop-tools"><button class="btn ghost" id="run" aria-expanded="false" aria-controls="preview-pane">Ver prévia</button></div>
+  <div id="preview-pane" class="project-preview" hidden><iframe class="preview" title="Prévia do projeto" sandbox="allow-scripts" id="preview"></iframe></div>
+</article>
+</section>
+<footer>Code Quest · Atividade prática de desenvolvimento web</footer>
+</main>
+</body>
+</html>
